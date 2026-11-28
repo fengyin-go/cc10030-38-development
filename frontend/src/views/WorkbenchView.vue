@@ -6,7 +6,16 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
-        <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
+        <RouterLink v-if="meta.key === 'crew_handover'" class="btn" data-testid="open-handover-view" to="/crew_handover/view">
+          打开替班视图
+        </RouterLink>
+        <button
+          v-if="meta.key !== 'crew_handover_voucher'"
+          class="btn primary"
+          data-testid="open-create"
+          type="button"
+          @click="openCreate"
+        >
           登记{{ meta.entity }}
         </button>
         <button class="btn" data-testid="export" type="button" @click="exportRows">

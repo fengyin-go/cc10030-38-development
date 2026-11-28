@@ -70,3 +70,30 @@ body { margin: 0; background: #f6f8fb; color: #1f2937; }
 .analysis-chart { display: flex; align-items: flex-end; gap: 8px; height: 160px; padding: 12px 0; }
 .analysis-bar { flex: 1; border-radius: 4px 4px 0 0; background: var(--brand); min-width: 24px; position: relative; transition: height 0.4s; }
 .analysis-bar span { position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%); font-size: 10px; color: var(--muted); white-space: nowrap; }
+
+/* 替班视图 */
+.date-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.date-field input { border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; }
+.notice-text { color: #067647; font-size: 13px; }
+.position-block { margin: 16px 0 24px; }
+.section-title { font-size: 15px; margin: 16px 0 8px; }
+.shift-table { margin-bottom: 12px; }
+.candidate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.candidate-panel { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px; }
+.candidate-panel.eligible { border-left: 4px solid #12b76a; }
+.candidate-panel.pending { border-left: 4px solid #f79009; }
+.candidate-panel header { display: flex; flex-direction: column; gap: 2px; margin-bottom: 8px; }
+.candidate-panel h4 { margin: 0; font-size: 14px; }
+.panel-hint { color: var(--muted); font-size: 12px; margin: 0; }
+.candidate-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.candidate-list > li { border-top: 1px solid #f0f2f5; padding-top: 8px; }
+.candidate-list > li:first-child { border-top: none; padding-top: 0; }
+.candidate-head { display: flex; justify-content: space-between; align-items: center; }
+.candidate-meta { margin: 2px 0; font-size: 12px; color: #344054; }
+.candidate-meta.muted { color: var(--muted); }
+.tag { font-size: 11px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.tag.ok { background: #ecfdf3; color: #067647; }
+.tag.warn { background: #fffaeb; color: #b54708; }
+.tag.muted { background: #f2f4f7; color: var(--muted); }
+.audit-block, .report-block { margin-top: 24px; }
+.audit-resolution { font-size: 14px; font-weight: 600; color: #175cd3; }
